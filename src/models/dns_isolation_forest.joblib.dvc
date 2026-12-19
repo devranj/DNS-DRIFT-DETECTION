@@ -1,0 +1,5 @@
+outs:
+- md5: fbf65223b96cdb90d2fcccfaf3c0c476
+  size: 2531976
+  hash: md5
+  path: dns_isolation_forest.joblib
