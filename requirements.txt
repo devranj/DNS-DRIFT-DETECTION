@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+mlflow
+pydantic
+fastapi
+uvicorn
+joblib
+pyarrow
+matplotlib
+pytest
+ruff
+
+dvc[s3]==3.67.1

@@ -1,0 +1,5 @@
+outs:
+- md5: bb3f8ac3d9a5cd13fff9acf9b82ecdcd
+  size: 1798126
+  hash: md5
+  path: infoblox_dns.log

@@ -1,0 +1,53 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# DVC-managed data
+
+# Model artifacts - DVC will manage these
+src/models/*.joblib
+src/models/training_report.json
+
+# MLflow
+mlflow_data/
+mlruns/
+
+# Backups
+*.backup
+
+# IDE and tooling
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Logs and build
+*.log
+build/
+dist/
+
+# Generated pipeline outputs
+*.backup
+*.backup.*
+
+src/training/train.py,backup
+
+
+# Ignore generated processed files, retain DVC metadata
+data/processed/*
+!data/processed/features/
+data/processed/features/*
+!data/processed/features/.gitignore
+!data/processed/features/*.dvc
